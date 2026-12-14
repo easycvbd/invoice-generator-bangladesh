@@ -1,48 +1,33 @@
-# 🧾 Invoice Generator Bangladesh — Easy CV BD | ইনভয়েস জেনারেটর অনলাইন
+# ইনভয়েস জেনারেটর ও বিল মেকার — Invoice Generator Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+ফ্রিল্যান্সার, ছোট ব্যবসা ও কর্পোরেট বিলিংয়ের জন্য Easy CV BD-এর **invoice generator** দিয়ে কোম্পানির লোগো, BIN/VAT নম্বর, ট্যাক্স ও ডিসকাউন্টসহ পেশাদার invoice তৈরি হয় — live preview দেখে PDF download, print বা share করা যায়, মোবাইল থেকেও।
 
-**Generate a professional invoice for your shop/business in Bangladesh** with the Easy CV BD tool — items, quantity, price, total — then download/print or send to your customer.
+👉 **[Invoice তৈরি করুন](https://easycvbd.com/tools/invoice-generator.php)**
 
-**Easy CV BD টুল দিয়ে বাংলাদেশে দোকান/ব্যবসার প্রফেশনাল ইনভয়েস তৈরি করুন** — পণ্য, পরিমাণ, দাম, মোটসহ — তারপর ডাউনলোড/প্রিন্ট করে কাস্টমারকে পাঠান।
+## Invoice-এ যা যা থাকে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **কোম্পানির তথ্য (Bill From)** — লোগো, ব্যবসার নাম, ঠিকানা-যোগাযোগ ও BIN/VAT নম্বর (ঐচ্ছিক)
+- **ক্লায়েন্টের তথ্য (Bill To)** — ক্লায়েন্টের নাম, ঠিকানা ও BIN নম্বর (থাকলে)
+- **Invoice বিবরণ** — invoice নম্বর, P.O. নম্বর, ইস্যু তারিখ ও due date
+- **আইটেম তালিকা** — বিবরণ, পরিমাণ, একক (pcs/kg) ও দর; যত খুশি আইটেম যোগ করা যায়
+- **হিসাব স্বয়ংক্রিয়** — subtotal, শতাংশে discount, tax/VAT ও grand total নিজে থেকেই বের হয়
+- **স্বাক্ষরের জায়গা** — Client Acceptance ও Authorized Signatory
 
-## 🔗 Links / লিংক
+## কীভাবে ব্যবহার করবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/invoice-generator.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+1. কোম্পানির নাম, ঠিকানা, লোগো ও BIN (ঐচ্ছিক) দিন।
+2. ক্লায়েন্টের তথ্য, invoice নম্বর ও তারিখ বসান।
+3. আইটেম, পরিমাণ ও দর যোগ করে discount ও tax ঠিক করুন।
+4. Preview দেখে **Download PDF**, print বা share করুন।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## সাধারণ প্রশ্ন
 
-| English | বাংলা |
-|---|---|
-| Professional invoice format | প্রফেশনাল ইনভয়েস ফরম্যাট |
-| Items, quantity, price & total | পণ্য, পরিমাণ, দাম ও মোট |
-| Download/print-ready invoice | ডাউনলোড/প্রিন্ট-রেডি ইনভয়েস |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+**BIN নম্বর না দিলে হবে?**
+হ্যাঁ, BIN ঐচ্ছিক — না দিলে invoice-এ সেই অংশ দেখায় না।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+**ফ্রিল্যান্সাররা ব্যবহার করতে পারবে?**
+অবশ্যই, সার্ভিসের বিলিংয়ের জন্য এটি বিশেষভাবে উপযোগী। দোকানের ছোট রসিদের জন্য [Cash Memo Maker](https://easycvbd.com/tools/cash-memo-maker.php) দেখুন।
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 🏪 Enter business, customer and items. / ব্যবসা, কাস্টমার ও পণ্যের তথ্য দিন।
-3. 🖨️ Download/print the invoice. / ইনভয়েস ডাউনলোড/প্রিন্ট করুন।
+---
 
-## 🖼️ Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-`invoice generator bangladesh` · `invoice format maker` · `ইনভয়েস জেনারেটর` · `ইনভয়েস ফরম্যাট` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Small business? | ছোট ব্যবসা হবে কি? | ✅ Yes, any shop/business. / হ্যাঁ, যেকোনো দোকান/ব্যবসা। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — invoice generator, CV ও business tools: [easycvbd.com](https://easycvbd.com/)*
